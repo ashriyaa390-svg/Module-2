@@ -18,7 +18,8 @@ print("Binary representation:", b)
 ```
 
 ## Output
-![Uploading image.png…]()
+<img width="511" height="232" alt="Screenshot 2026-12-19 214706" src="https://github.com/user-attachments/assets/40dd2840-e34e-4cfa-9e4d-3067c400501b" />
+
 
 ## Result
 Thus, the Python program to convert the number 16 into its binary representation using the built-in function was executed successfully and the output was verified.
